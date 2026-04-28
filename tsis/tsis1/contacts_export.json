@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Aigerim",
+        "email": "aigerim@gmail.com",
+        "birthday": "2001-11-22",
+        "group": null,
+        "phones": [
+            "701234567:mobile"
+        ]
+    },
+    {
+        "name": "Arman",
+        "email": "arman@mail.ru",
+        "birthday": "1999-12-01",
+        "group": null,
+        "phones": [
+            "777888999:home"
+        ]
+    },
+    {
+        "name": "Ali",
+        "email": "ali@gmail.com",
+        "birthday": "2002-05-10",
+        "group": null,
+        "phones": [
+            "777123456:mobile"
+        ]
+    },
+    {
+        "name": "Dias",
+        "email": "dias@yahoo.com",
+        "birthday": "2000-02-15",
+        "group": null,
+        "phones": [
+            "770987654:work"
+        ]
+    },
+    {
+        "name": "Madina",
+        "email": "madina@gmail.com",
+        "birthday": "2003-07-08",
+        "group": null,
+        "phones": [
+            "705555555:mobile"
+        ]
+    }
+]

@@ -1,0 +1,5 @@
+DB_NAME = "tsis"
+DB_USER = "postgres"
+DB_PASSWORD = "Ako+2008"
+DB_HOST = "localhost"
+DB_PORT = "5432"
